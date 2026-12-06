@@ -25,6 +25,8 @@
 
 ## 分布式
 
+- [cloud-data-status-mcp](https://www.mcpstamp.com/free-servers/cloud-data-status-mcp/) - Open MCP server for monitoring live cloud and database provider incidents and pipeline risk. ([GitHub](https://github.com/theluckystrike/cloud-data-status-mcp))
+
 - [漫谈分布式系统（二十三）：分布式数据仓库](https://weekly.manong.io/bounce?url=https%3A%2F%2Ftoutiao.io%2Fk%2Flk48kxt&aid=20223&nid=327)
 - [分布式事务方案：SAGA 模式](https://weekly.manong.io/bounce?url=https%3A%2F%2Ftoutiao.io%2Fk%2F5oci732&aid=20139&nid=325)
 - [13 张图彻底搞懂分布式系统服务注册与发现原理](https://weekly.manong.io/bounce?url=https%3A%2F%2Ftoutiao.io%2Fk%2Ff9kkb5t&aid=20103&nid=324)
